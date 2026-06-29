@@ -1,39 +1,38 @@
-# Kaiorism-
-The official repository for Kaiorism – a philosophical framework for action under uncertainty, developed by James Quinn.
-
-
 # Kaiorism
 
-**Kaiorism** is a philosophical framework for deciding when to act under conditions of uncertainty.
+> "The right moment need not be the perfect moment."
 
-It argues that the right moment to act need not be the perfect moment. Instead, action should occur when the expected benefits of waiting are outweighed by the costs of delay.
+**Kaiorism** is a philosophical framework for action under uncertainty, developed by **James Quinn (2026)**.
 
-Developed by **James Quinn (2026)**.
+## Abstract
 
-## Core Principles
+Kaiorism explores when rational action should occur when perfect certainty is unavailable. It argues that waiting is only rational while the expected benefits of waiting outweigh the costs of delay. Once delay becomes more harmful than useful, the decision has passed the **Kaioric Threshold**.
 
-- Action under uncertainty
-- The Kaioric Threshold
-- The Kaioric Measure
-- Opportunity finitude
-- Active failure
-- Passive failure
+## Core Concepts
 
-## Central Idea
+- **Kaioric Threshold** — the point where further waiting becomes irrational.
+- **Kaioric Measure** — a way of evaluating timing, uncertainty, opportunity, and cost.
+- **Opportunity Finitude** — the idea that opportunities are limited and can expire.
+- **Active Failure** — failure caused by acting wrongly or too soon.
+- **Passive Failure** — failure caused by not acting when action was needed.
 
-Kaiorism proposes that every decision has a point at which further waiting becomes irrational. This point is called the **Kaioric Threshold**.
+## Central Claim
 
-## Contents
+The right moment to act does not have to be the perfect moment. In many situations, waiting for perfect certainty can become its own form of failure.
 
-- 📄 Kaiorism Paper
-- 📚 Definitions
-- 📝 Future revisions
+## Read the Paper
+
+A full version of the Kaiorism paper will be added here.
 
 ## Status
 
-Current version: **Version 1.0**
+Current version: **1.0**
 
-This philosophy is an ongoing project and may evolve over time.
+Kaiorism is an ongoing philosophical project. Future versions may refine the definitions, arguments, examples, and responses to criticism.
+
+## Discussion
+
+Constructive criticism, questions, and alternative perspectives are welcome. The aim of Kaiorism is not to avoid disagreement, but to become clearer through reasoned discussion.
 
 ## Citation
 
